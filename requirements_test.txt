@@ -2,3 +2,5 @@ pytest-homeassistant-custom-component==0.13.375
 dulwich==1.2.22
 merge3==1.0.0
 ruff==0.15.0
+# Unpinned by the test plugin; 10.x breaks its fixtures. Match the pin in HA's package_constraints.txt.
+habluetooth==7.1.2
